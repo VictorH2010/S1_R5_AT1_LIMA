@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Inter', sans-serif;
+}
+
+html,
+body {
+width: 100%;
+height: 100%;
+}
+
+.titulo_cabecalho{
+    color: #F5F7FC;
+    font-weight: bold;
+}
+
+.cabecalho{
+    display: flex;
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 100px;
+}
+
+.hero{
+    width: 100%;
+    height: 675px;
+    background-color: #0D1626;
+}
+
+.footer{
+    width: 100%;
+    height: 50px;
+    background-color: black;
+}
+
+.cabecalho_menu{
+    display: flex;
+    gap: 70px;
+    align-items: center;
+}
+
+.btn_vamos-conversar{
+    background-color: #14223B;
+    border: 1px solid #2C4673;
+    border-radius: 5px;
+    width: 130px;
+    height: 30px;
+    color: #F5F7FC;
+}
+
+.cabecalho_menu-link{
+    color: #A4AFBF;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.sobre_mim{
+    display: flex;
+    background-color: red;
+    height: 100%;
+    width: 45%;
+}
+
+.titulo_pagina{
+    margin: 20px 35px 10px ;
+    color: #F5F7FC;
+}
