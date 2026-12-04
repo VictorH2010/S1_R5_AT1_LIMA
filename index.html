@@ -77,20 +77,20 @@
             <span class="desc_formulario">Preencha seus dados para solicitar um orçamento.</span> 
                 <form action="">
                     <div class="caixa_nome">
-                        <label for="nome">Nome completo</label>
-                        <input type="text" id="nome" name="nome" placeholder="Como você se chama?" required>
+                        <label class="nome_formulario" for="nome">Nome completo</label>
+                        <input class="input_nome" type="text" id="nome" name="nome" placeholder="Como você se chama?" required>
                     </div>
                     <div class="caixa_email">
-                        <label for="email">E-mail</label>
-                        <input type="text" id="email" name="email" placeholder="seuemail@exemplom.com" required>
+                        <label class="email_formulario" for="email">E-mail</label>
+                        <input class="input_email" type="text" id="email" name="email" placeholder="seuemail@exemplom.com" required>
                     </div>
                     <div class="caixa_telefone">
-                        <label for="telefone">telefone</label>
-                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                        <label class="telefone_formulario" for="telefone">telefone</label>
+                        <input class="input_telefone" type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
                     </div>
                     <div class="caixa_servico">
-                        <label for="serviço">Qual serviço você procura?</label>
-                        <select id="serviço" name="serviço">
+                        <label class="servico_formulario" for="serviço">Qual serviço você procura?</label>
+                        <select class="select_servico" id="serviço" name="serviço">
                             <option value="">Selecione um serviço</option>
                             <option value="Vendas">Vendas</option>
                             <option value="MonitorDeBrinquedos">Monitor de brinquedos</option>
@@ -98,18 +98,22 @@
                         </select>
                     </div>
                     <div class="caixa_mensagem">
-                        <label for="mensagem">Mensagem</label>
-                        <textarea name="mensagem" id="mensagem" placeholder="Conte sobre sua necessidade, objeticos e prazos..."></textarea>
-                    </div>
-                    <div class="btn_enviar">
-                        <button type="submit">Enviar solicitação</button>
+                        <label class="mensagem_formulario" for="mensagem">Mensagem</label>
+                        <textarea class="textarea_mensagem" name="mensagem" id="mensagem" placeholder="Conte sobre sua necessidade, objeticos e prazos..."></textarea>
                     </div>
                 </form>
-                <span>Seus dados serão utilizados apenas para retornar seu contato</span>
+                <div>
+                    <button class="btn_enviar" type="submit">Enviar solicitação</button>
+                </div>
+                <span class="seguranca_dados_cliente">Seus dados serão utilizados apenas para retornar seu contato.</span>
             </article>
     </section>
     <footer class="footer">
-
+        <div class="info_footer">
+            <span class="nome_footer">Victor Hugo</span>
+            <span class="ocupacao_footer">Freelancer | Soluções e Serviços</span>
+        </div>
+        <span class="direitos_reservados">© 2026 Victor Hugo. Todos os direitos reservados.</span>
     </footer>
 </body>
 </html>

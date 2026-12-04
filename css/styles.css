@@ -37,6 +37,9 @@ height: 100%;
 }
 
 .footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     width: 100%;
     height: 50px;
     background-color: black;
@@ -49,6 +52,7 @@ height: 100%;
 }
 
 .btn_vamos-conversar{
+    cursor: pointer;
     background-color: #14223B;
     border: 1px solid #2C4673;
     border-radius: 5px;
@@ -61,6 +65,10 @@ height: 100%;
     color: #A4AFBF;
     font-weight: 500;
     font-size: 14px;
+}
+
+.cabecalho_menu-link:hover{
+    font-size: 15px;
 }
 
 .hero_section{
@@ -153,4 +161,135 @@ form{
     display: flex;
     flex-direction: column;
     grid-column: span 2;
+}
+
+.nome_formulario,
+.email_formulario,
+.telefone_formulario,
+.servico_formulario,
+.mensagem_formulario{
+    color: #DFE6F1;
+    padding-bottom: 10px;
+}
+
+.input_nome{
+    color: #8594AC;
+    height: 50px;
+    width: 100%;
+    background-color: #0D1626;
+    border: 1px solid #34435B;
+    border-radius: 10px;
+    justify-content: center;
+    padding-left:15px;
+}
+
+.caixa_email{
+    display: flex;
+    flex-direction: column;
+}
+
+.input_email{
+    color: #8594AC;
+    height: 50px;
+    width: 100%;
+    background-color: #0D1626;
+    border: 1px solid #34435B;
+    border-radius: 10px;
+    justify-content: center;
+    padding-left:15px;
+}
+
+.caixa_telefone{
+    display: flex;
+    flex-direction: column;
+}
+
+.input_telefone{
+    color: #8594AC;
+    height: 50px;
+    width: 100%;
+    background-color: #0D1626;
+    border: 1px solid #34435B;
+    border-radius: 10px;
+    justify-content: center;
+    padding-left:15px;
+}
+
+.caixa_servico{
+    display: flex;
+    flex-direction: column;
+    grid-column: span 2;
+}
+
+.select_servico{
+    color: #8594AC;
+    height: 50px;
+    width: 100%;
+    background-color: #0D1626;
+    border: 1px solid #34435B;
+    border-radius: 10px;
+    justify-content: center;
+    padding-left:15px;
+}
+
+.caixa_mensagem{
+    display: flex;
+    flex-direction: column;
+    grid-column: span 2;
+}
+
+.textarea_mensagem{
+    color: #8594AC;
+    padding-top: 15px;
+    height: 100px;
+    width: 100%;
+    background-color: #0D1626;
+    border: 1px solid #34435B;
+    border-radius: 10px;
+    justify-content: center;
+    padding-left:15px;
+}
+
+.btn_enviar{
+    cursor: pointer;
+    color: #FFFFFF;
+    width: 572.8px;
+    height: 50px;
+    margin-left: 20px;
+    border-radius: 10px;
+    background-color: #3E7BFA;
+    border: none;
+}
+
+.seguranca_dados_cliente{
+    color: #97A7BF;
+    font-size: 10px;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.info_footer{
+    display: flex;
+    flex-direction: column;
+}
+
+.nome_footer{
+    margin-top: 3px;
+    margin-left: 100px;
+    color: #F5F7FC;
+    font-size: 15px;
+}
+
+.ocupacao_footer{
+    font-size: 10px;
+    margin-top: 4px;
+    margin-left: 100px;
+    color: #8F9DB2;
+}
+
+.direitos_reservados{
+    margin-right: 100px;
+    margin-top: 7px;
+    font-size: 10px;
+    color: #8F9DB2;
 }
