@@ -13,16 +13,16 @@
         </a>
         <nav class="cabecalho_navegacao">
             <ul class="cabecalho_menu">
-                <li class="cabecalgo_menu-item">
+                <li class="cabecalho_menu-item">
                     <a href="" class="cabecalho_menu-link">Início</a>
                 </li>
-                <li class="cabecalgo_menu-item">
+                <li class="cabecalho_menu-item">
                     <a href="" class="cabecalho_menu-link">Sobre mim</a>
                 </li>
-                <li class="cabecalgo_menu-item">
+                <li class="cabecalho_menu-item">
                     <a href="" class="cabecalho_menu-link">Serviços</a>
                 </li>
-                <li class="cabecalgo_menu-item">
+                <li class="cabecalho_menu-item">
                     <a href="" class="cabecalho_menu-link">Contato</a>
                 </li>
                 <button class="btn btn_vamos-conversar">Vamos conversar</button>
@@ -30,27 +30,41 @@
         </nav>
     </header>
     <section class="hero">
-        <article class="sobre_mim">
-            <div>
-                <div>
+        <article class="hero_section">
+            <div class="introducao_apresentacao">
+                <div class="primeiro_bloco_sobre_mim">
                     <h1 class="titulo_pagina">Vamos 
                         <br> crescer juntos ?
                     </h1>
-                    <p>Conte um pouco sobre o que você precisa e entrarei em contato 
+                    <p class="projeto_cliente">Conte um pouco sobre o que você precisa e entrarei em contato 
                         para entender melhor o seu projeto.
                     </p>
                 </div>
-                <div>
-                    <span>SIMPLICIDADE, DO INÍCIO AO FIM.</span>
+                <div class="segundo_bloco">
+                    <span class="titulo_segundo_bloco">SIMPLICIDADE, DO INÍCIO AO FIM.</span>
+                    <ol>
+                        <li class="item_passo-a-passo">
+                            <p class="titulo_passo-a-passo">Você conta sua ideia</p>
+                            <p class="desc_passo-a-passo">Descreva o serviço que espera.</p>
+                        </li>
+                        <li class="item_passo-a-passo">
+                            <p class="titulo_passo-a-passo">Alinhamos os detalhes</p>
+                            <p class="desc_passo-a-passo">Conversamos sobre escopo e orçamento</p>
+                        </li>
+                        <li class="item_passo-a-passo">
+                            <p class="titulo_passo-a-passo">Colocamos em prática</p>
+                            <p class="desc_passo-a-passo">Tudo combinado, é hora de começar.</p>
+                        </li>
+                    </ol>
                 </div>
-                <div>
-                    <span>UM POUCO SOBRE MIM</span>
-                    <p>
+                <div class="terceiro_bloco">
+                    <span class="titulo_terceiro_bloco">UM POUCO SOBRE MIM</span>
+                    <p class="sobre_mim">
                         Sou o Victor, gosto de tecnologia, motos carros e de aprender 
                         <br>coisas novas. Atualmente estou estudando e buscando
                         <br>adquirir experiências para construir meu futuro profissional.
                     </p>
-                    <p>
+                    <p class="sobre_mim">
                         Gosto de conhecer coisas diferentes, enfrentar desafios
                         <br>e aprender um pouco a cada dia. Ainda tenho muito a aprender,
                         <br>mas estou sempre buscando melhorar.
@@ -58,6 +72,41 @@
                 </div>
             </div>
         </article>
+        <article class="formulario_contato">
+            <span class="titulo_formulario">Fale sobre seu projeto</span>
+            <span class="desc_formulario">Preencha seus dados para solicitar um orçamento.</span> 
+                <form action="">
+                    <div class="caixa_nome">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Como você se chama?" required>
+                    </div>
+                    <div class="caixa_email">
+                        <label for="email">E-mail</label>
+                        <input type="text" id="email" name="email" placeholder="seuemail@exemplom.com" required>
+                    </div>
+                    <div class="caixa_telefone">
+                        <label for="telefone">telefone</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                    </div>
+                    <div class="caixa_servico">
+                        <label for="serviço">Qual serviço você procura?</label>
+                        <select id="serviço" name="serviço">
+                            <option value="">Selecione um serviço</option>
+                            <option value="Vendas">Vendas</option>
+                            <option value="MonitorDeBrinquedos">Monitor de brinquedos</option>
+                            <option value="Garçom">Garçom</option>
+                        </select>
+                    </div>
+                    <div class="caixa_mensagem">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea name="mensagem" id="mensagem" placeholder="Conte sobre sua necessidade, objeticos e prazos..."></textarea>
+                    </div>
+                    <div class="btn_enviar">
+                        <button type="submit">Enviar solicitação</button>
+                    </div>
+                </form>
+                <span>Seus dados serão utilizados apenas para retornar seu contato</span>
+            </article>
     </section>
     <footer class="footer">
 
